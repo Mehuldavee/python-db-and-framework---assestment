@@ -1,0 +1,7 @@
+<h2>My Tasks</h2>
+<a href="/tasks/add/">Add Task</a>
+<ul>
+{% for t in tasks %}
+<li>{{t.title}} - {{t.priority}} - {{t.due_date}}</li>
+{% endfor %}
+</ul>
